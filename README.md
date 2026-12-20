@@ -26,7 +26,7 @@ papers so students spend their limited time where it matters most.
 - Streamlit (frontend)
 - Gemini API (topic extraction, question matching, quiz)
 - RAG approach grounded in the student's own material
-- pypdf for PDF text extraction
+- PyMuPDF (fast, cached) for PDF text extraction, pypdf as fallback
 
 ## Run locally
 
