@@ -1,0 +1,99 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [4 0 R 6 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Contents 5 0 R /Resources << /Font << /F1 3 0 R >> >> >>
+endobj
+5 0 obj
+<< /Length 2816 >>
+stream
+BT /F1 16 Tf 50 790 Td
+/F1 16 Tf (Machine Learning - Sample Book) Tj
+0 -18 Td /F1 11 Tf (ExamGap AI demo data \(sample, made for hackathon demo\)) Tj
+0 -18 Td /F1 11 Tf () Tj
+0 -18 Td /F1 11 Tf () Tj
+0 -18 Td /F1 16 Tf (Chapter 1: Linear Regression) Tj
+0 -18 Td /F1 11 Tf (Predicts a continuous value using a straight line. Trained by minimizing mean squared) Tj
+0 -18 Td /F1 11 Tf (error. Gradient descent updates weights step by step.) Tj
+0 -18 Td /F1 11 Tf (Key terms: linear regression, training, testing, model.) Tj
+0 -18 Td /F1 11 Tf () Tj
+0 -18 Td /F1 16 Tf (Chapter 2: Logistic Regression) Tj
+0 -18 Td /F1 11 Tf (Predicts a probability for classification using the sigmoid function. Decision boundary) Tj
+0 -18 Td /F1 11 Tf (is where probability equals 0.5.) Tj
+0 -18 Td /F1 11 Tf (Key terms: logistic regression, training, testing, model.) Tj
+0 -18 Td /F1 11 Tf () Tj
+0 -18 Td /F1 16 Tf (Chapter 3: Decision Trees) Tj
+0 -18 Td /F1 11 Tf (Splits data using features that reduce impurity, measured by Gini index or entropy. Easy) Tj
+0 -18 Td /F1 11 Tf (to explain, but can overfit.) Tj
+0 -18 Td /F1 11 Tf (Key terms: decision trees, training, testing, model.) Tj
+0 -18 Td /F1 11 Tf () Tj
+0 -18 Td /F1 16 Tf (Chapter 4: K-Means Clustering) Tj
+0 -18 Td /F1 11 Tf (Unsupervised clustering. Choose K centroids, assign points to nearest centroid,) Tj
+0 -18 Td /F1 11 Tf (recompute centroids, repeat until stable.) Tj
+0 -18 Td /F1 11 Tf (Key terms: k-means clustering, training, testing, model.) Tj
+0 -18 Td /F1 11 Tf () Tj
+0 -18 Td /F1 16 Tf (Chapter 5: Neural Networks Basics) Tj
+0 -18 Td /F1 11 Tf (Layers of neurons with weights, biases and activation functions. Backpropagation) Tj
+0 -18 Td /F1 11 Tf (computes gradients, gradient descent updates weights.) Tj
+0 -18 Td /F1 11 Tf (Key terms: neural networks basics, training, testing, model.) Tj
+0 -18 Td /F1 11 Tf () Tj
+0 -18 Td /F1 16 Tf (Chapter 6: Convolutional Neural Networks) Tj
+0 -18 Td /F1 11 Tf (CNNs use convolution filters to detect patterns in images. Pooling reduces size. Used) Tj
+0 -18 Td /F1 11 Tf (for image classification.) Tj
+0 -18 Td /F1 11 Tf (Key terms: convolutional neural networks, training, testing, model.) Tj
+0 -18 Td /F1 11 Tf () Tj
+0 -18 Td /F1 16 Tf (Chapter 7: Recurrent Neural Networks) Tj
+0 -18 Td /F1 11 Tf (RNNs process sequences step by step and keep a hidden state. Used for text and time) Tj
+0 -18 Td /F1 11 Tf (series. Vanishing gradients are a problem.) Tj
+0 -18 Td /F1 11 Tf (Key terms: recurrent neural networks, training, testing, model.) Tj
+0 -18 Td /F1 11 Tf () Tj
+0 -18 Td /F1 16 Tf (Chapter 8: Overfitting and Regularization) Tj
+0 -18 Td /F1 11 Tf (Overfitting means memorizing training data and failing on new data. Fixes: more data,) Tj
+0 -18 Td /F1 11 Tf (dropout, L1/L2 regularization, early stopping.) Tj
+ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Contents 7 0 R /Resources << /Font << /F1 3 0 R >> >> >>
+endobj
+7 0 obj
+<< /Length 810 >>
+stream
+BT /F1 16 Tf 50 790 Td
+/F1 11 Tf (Key terms: overfitting and regularization, training, testing, model.) Tj
+0 -18 Td /F1 11 Tf () Tj
+0 -18 Td /F1 16 Tf (Chapter 9: Evaluation Metrics) Tj
+0 -18 Td /F1 11 Tf (Accuracy, precision, recall and F1 score measure classification. Precision is about) Tj
+0 -18 Td /F1 11 Tf (false positives, recall about false negatives.) Tj
+0 -18 Td /F1 11 Tf (Key terms: evaluation metrics, training, testing, model.) Tj
+0 -18 Td /F1 11 Tf () Tj
+0 -18 Td /F1 16 Tf (Chapter 10: Dimensionality Reduction PCA) Tj
+0 -18 Td /F1 11 Tf (PCA finds directions of maximum variance and projects data onto fewer components,) Tj
+0 -18 Td /F1 11 Tf (keeping most information.) Tj
+0 -18 Td /F1 11 Tf (Key terms: dimensionality reduction pca, training, testing, model.) Tj
+0 -18 Td /F1 11 Tf () Tj
+ET
+endstream
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000191 00000 n 
+0000000317 00000 n 
+0000003185 00000 n 
+0000003311 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+4172
+%%EOF

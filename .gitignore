@@ -1,0 +1,22 @@
+# Streamlit secrets — never commit real API keys
+.streamlit/secrets.toml
+!.streamlit/secrets.toml.example
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Editor / OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.log

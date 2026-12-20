@@ -1,0 +1,58 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [4 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Contents 5 0 R /Resources << /Font << /F1 3 0 R >> >> >>
+endobj
+5 0 obj
+<< /Length 1221 >>
+stream
+BT /F1 16 Tf 50 790 Td
+/F1 16 Tf (Machine Learning Final Exam 2024) Tj
+0 -18 Td /F1 11 Tf (ExamGap AI demo data \(sample past paper\)) Tj
+0 -18 Td /F1 11 Tf () Tj
+0 -18 Td /F1 11 Tf (Attempt all questions.) Tj
+0 -18 Td /F1 11 Tf () Tj
+0 -18 Td /F1 11 Tf () Tj
+0 -18 Td /F1 11 Tf (Q1.) Tj
+0 -18 Td /F1 11 Tf (A house price dataset is given. Fit a linear regression model and interpret the) Tj
+0 -18 Td /F1 11 Tf (coefficients.) Tj
+0 -18 Td /F1 11 Tf () Tj
+0 -18 Td /F1 11 Tf (Q2.) Tj
+0 -18 Td /F1 11 Tf (Build a decision tree for the given table. Calculate Gini impurity for the first split.) Tj
+0 -18 Td /F1 11 Tf () Tj
+0 -18 Td /F1 11 Tf (Q3.) Tj
+0 -18 Td /F1 11 Tf (Explain K-Means clustering. How do we choose the value of K?) Tj
+0 -18 Td /F1 11 Tf () Tj
+0 -18 Td /F1 11 Tf (Q4.) Tj
+0 -18 Td /F1 11 Tf (Explain activation functions. Why do we need non-linear activation in neural networks?) Tj
+0 -18 Td /F1 11 Tf () Tj
+0 -18 Td /F1 11 Tf (Q5.) Tj
+0 -18 Td /F1 11 Tf (Explain convolution and pooling in CNNs. Why are CNNs good for images?) Tj
+0 -18 Td /F1 11 Tf () Tj
+0 -18 Td /F1 11 Tf (Q6.) Tj
+0 -18 Td /F1 11 Tf (Explain dropout and L2 regularization. How do they help generalization?) Tj
+0 -18 Td /F1 11 Tf () Tj
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000185 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1584
+%%EOF
