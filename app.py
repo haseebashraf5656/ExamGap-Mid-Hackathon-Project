@@ -145,7 +145,7 @@ def gemini_client(api_key):
 
 
 def gemini_json(client, prompt):
-    resp = client.models.generate_content(model="gemini-2.0-flash", contents=prompt)
+    resp = client.models.generate_content(model="gemini-3.6-flash", contents=prompt)
     text = (resp.text or "").strip()
     text = re.sub(r"^```(?:json)?|```$", "", text, flags=re.M).strip()
     return json.loads(text)
@@ -220,9 +220,10 @@ with st.sidebar:
         default_key = st.secrets.get("GEMINI_API_KEY", "")
     except Exception:
         default_key = os.environ.get("GEMINI_API_KEY", "")
-    api_key = st.text_input("Gemini API key (optional)", value=default_key, type="password",
-                            help="With a key, AI extracts topics and matches questions. "
-                                 "Without it, keyword matching is used so the demo still runs.")
+    entered_key = st.text_input("Gemini API key (optional)", value="", type="password",
+                            help="Only needed when running locally. On Streamlit Cloud the key "
+                                 "comes from app secrets and is never shown here.")
+    api_key = entered_key or default_key
     days = st.slider("Days left before exam", 1, 14, 3)
     st.markdown("---")
     st.markdown("**Honest note:** ExamGap shows the *pattern* of past papers. "
